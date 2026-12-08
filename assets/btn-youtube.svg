@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 146 40" width="146" height="40" fill="none">
+  <defs>
+    <linearGradient id="g_YOUTUBE" x1="0" y1="0" x2="146" y2="40" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#081020"/>
+      <stop offset="100%" stop-color="#0C172B"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="144" height="38" rx="10" fill="url(#g_YOUTUBE)" stroke="#F43F5E" stroke-opacity="0.65" stroke-width="1.4"/>
+  <rect x="1" y="1" width="144" height="2" rx="1" fill="#F43F5E" fill-opacity="0.85"/>
+  <rect x="15.5" y="13.5" width="17" height="13" rx="3.5" stroke="#F43F5E" stroke-width="1.7"/><polygon points="22.3,17 22.3,23 27.5,20" fill="#F43F5E"/>
+  <text x="44" y="24.5" font-family="ui-monospace, 'Cascadia Code', Consolas, monospace" font-size="12.5" font-weight="800" fill="#F8FAFC" letter-spacing="1.2">YOUTUBE</text>
+  <circle cx="132" cy="20" r="2.8" fill="#F43F5E">
+    <animate attributeName="opacity" values="1;0.25;1" dur="2.2s" repeatCount="indefinite"/>
+  </circle>
+</svg>

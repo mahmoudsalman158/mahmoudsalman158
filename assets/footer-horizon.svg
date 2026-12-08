@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 90" width="1200" height="90" fill="none">
+  <defs>
+    <linearGradient id="fLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#F59E0B"/>
+      <stop offset="75%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="fglow" x="-10%" y="-40%" width="120%" height="180%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect x="0" y="0" width="1200" height="90" rx="14" fill="#050912" stroke="#1E293B" stroke-width="1.2"/>
+
+  <path d="M 0 54 Q 150 26 300 54 T 600 54 T 900 54 T 1200 54" stroke="url(#fLine)" stroke-width="2" fill="none" filter="url(#fglow)" opacity="0.8">
+    <animate attributeName="d"
+      values="M 0 54 Q 150 26 300 54 T 600 54 T 900 54 T 1200 54;
+              M 0 54 Q 150 82 300 54 T 600 54 T 900 54 T 1200 54;
+              M 0 54 Q 150 26 300 54 T 600 54 T 900 54 T 1200 54"
+      dur="5.5s" repeatCount="indefinite"/>
+  </path>
+
+  <text x="600" y="40" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700" fill="#94A3B8" letter-spacing="2.4">
+    ENGINEERED TO BREAK  ·  ARCHITECTED TO DEFEND  //  MAHMOUD SALMAN
+  </text>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 148 40" width="148" height="40" fill="none">
+  <defs>
+    <linearGradient id="g_EMAIL ME" x1="0" y1="0" x2="148" y2="40" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#081020"/>
+      <stop offset="100%" stop-color="#0C172B"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="146" height="38" rx="10" fill="url(#g_EMAIL ME)" stroke="#10B981" stroke-opacity="0.65" stroke-width="1.4"/>
+  <rect x="1" y="1" width="146" height="2" rx="1" fill="#10B981" fill-opacity="0.85"/>
+  <rect x="15.5" y="13.5" width="17" height="13" rx="2.5" stroke="#10B981" stroke-width="1.7"/><path d="M16.5 14.8 L24 20.8 L31.5 14.8" stroke="#10B981" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="44" y="24.5" font-family="ui-monospace, 'Cascadia Code', Consolas, monospace" font-size="12.5" font-weight="800" fill="#F8FAFC" letter-spacing="1.2">EMAIL ME</text>
+  <circle cx="134" cy="20" r="2.8" fill="#10B981">
+    <animate attributeName="opacity" values="1;0.25;1" dur="2.2s" repeatCount="indefinite"/>
+  </circle>
+</svg>

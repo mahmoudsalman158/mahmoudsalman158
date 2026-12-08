@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 255" width="1200" height="255" fill="none">
+  <defs>
+    <linearGradient id="termBg" x1="0" y1="0" x2="1200" y2="255" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050912"/>
+      <stop offset="100%" stop-color="#091224"/>
+    </linearGradient>
+    <radialGradient id="radarGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.22"/>
+      <stop offset="70%" stop-color="#06B6D4" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#050912" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sweepGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .m { font-family: ui-monospace, 'Cascadia Code', 'Fira Code', Consolas, monospace; }
+    .cur { animation: bl 1s steps(2, start) infinite; }
+    @keyframes bl { 0%,100% { opacity: 1; } 50% { opacity: 0; } }
+  </style>
+
+  <!-- Main Window -->
+  <rect x="1.5" y="1.5" width="1197" height="252" rx="16" fill="url(#termBg)" stroke="#1E293B" stroke-width="1.5"/>
+
+  <!-- Top Terminal Chrome Bar -->
+  <path d="M 16 1.5 H 1184 A 14.5 14.5 0 0 1 1198.5 16 V 38 H 1.5 V 16 A 14.5 14.5 0 0 1 16 1.5 Z" fill="#0B1325"/>
+  <line x1="1.5" y1="38" x2="1198.5" y2="38" stroke="#1E293B" stroke-width="1"/>
+  <circle cx="24" cy="20" r="5.5" fill="#F43F5E"/>
+  <circle cx="44" cy="20" r="5.5" fill="#F59E0B"/>
+  <circle cx="64" cy="20" r="5.5" fill="#10B981"/>
+  <text x="90" y="24" class="m" font-size="12" font-weight="700" fill="#94A3B8">mahmoud@cyberforge: ~/profile — bash</text>
+  <text x="1175" y="24" text-anchor="end" class="m" font-size="11" fill="#38BDF8">TLS 1.3 · ZERO-TRUST</text>
+
+  <!-- Divider between Terminal and Live Radar -->
+  <line x1="875" y1="54" x2="875" y2="238" stroke="#1E293B" stroke-width="1" stroke-dasharray="4 6"/>
+
+  <!-- Left: Structured Identity Output -->
+  <g transform="translate(28, 70)" class="m" font-size="13.5">
+    <text x="0" y="0" font-weight="700">
+      <tspan fill="#10B981">mahmoud@cyberforge</tspan><tspan fill="#64748B">:</tspan><tspan fill="#38BDF8">~</tspan><tspan fill="#94A3B8">$ whoami --spec</tspan>
+    </text>
+
+    <text x="0" y="30"><tspan fill="#64748B">certification  :</tspan> <tspan fill="#FBBF24" font-weight="700">INE eJPT v2 (Junior Penetration Tester)</tspan></text>
+    <text x="0" y="56"><tspan fill="#64748B">education      :</tspan> <tspan fill="#E2E8F0">B.Sc. Electronics &amp; Communications Engineering — Zagazig Univ. (2026)</tspan></text>
+    <text x="0" y="82"><tspan fill="#64748B">offensive      :</tspan> <tspan fill="#FB7185">Red Teaming · Web/API/Network/Wireless Pentesting · OT Protocol Audits</tspan></text>
+    <text x="0" y="108"><tspan fill="#64748B">defensive      :</tspan> <tspan fill="#38BDF8">5-VLAN pfSense/OVS Segmentation · Wazuh SIEM XML · Dual-Layer SOAR</tspan></text>
+    <text x="0" y="134"><tspan fill="#64748B">flagship build :</tspan> <tspan fill="#34D399" font-weight="700">CyberForge 2026 — AI OT/SCADA Defense, 3D Digital Twin &amp; Rover C2</tspan></text>
+
+    <text x="0" y="164" font-weight="700">
+      <tspan fill="#10B981">mahmoud@cyberforge</tspan><tspan fill="#64748B">:</tspan><tspan fill="#38BDF8">~</tspan><tspan fill="#94A3B8">$ </tspan>
+    </text>
+    <rect x="194" y="152" width="9" height="15" rx="1" fill="#38BDF8" class="cur"/>
+  </g>
+
+  <!-- Right: Animated 360-deg Tactical Security Radar -->
+  <g transform="translate(1038, 146)">
+    <circle cx="0" cy="0" r="82" fill="url(#radarGlow)" stroke="#1E293B" stroke-width="1.2"/>
+    <circle cx="0" cy="0" r="56" stroke="#1E293B" stroke-width="1" stroke-dasharray="3 5"/>
+    <circle cx="0" cy="0" r="30" stroke="#1E293B" stroke-width="1"/>
+    <line x1="-82" y1="0" x2="82" y2="0" stroke="#1E293B" stroke-width="0.9"/>
+    <line x1="0" y1="-82" x2="0" y2="82" stroke="#1E293B" stroke-width="0.9"/>
+
+    <!-- Rotating Radar Sweep Wedge -->
+    <g>
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="4.2s" repeatCount="indefinite"/>
+      <path d="M 0 0 L 0 -80 A 80 80 0 0 1 68 -42 Z" fill="url(#sweepGrad)"/>
+      <line x1="0" y1="0" x2="0" y2="-80" stroke="#10B981" stroke-width="1.8"/>
+    </g>
+
+    <!-- Pulsing Node Blips -->
+    <circle cx="34" cy="-26" r="4" fill="#38BDF8"><animate attributeName="opacity" values="1;0.2;1" dur="2.1s" repeatCount="indefinite"/></circle>
+    <circle cx="-44" cy="18" r="4" fill="#F59E0B"><animate attributeName="opacity" values="0.2;1;0.2" dur="2.6s" repeatCount="indefinite"/></circle>
+    <circle cx="22" cy="44" r="4" fill="#F43F5E"><animate attributeName="opacity" values="1;0.15;1" dur="1.7s" repeatCount="indefinite"/></circle>
+    <circle cx="0" cy="0" r="3.5" fill="#10B981"/>
+
+    <text x="0" y="99" text-anchor="middle" class="m" font-size="10" font-weight="700" fill="#64748B" letter-spacing="1.4">
+      ACTIVE RECON RADAR
+    </text>
+  </g>
+</svg>
